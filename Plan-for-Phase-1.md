@@ -1,0 +1,3 @@
+- Track all the schemas, memories, raw files in git tracked (optional remote) directory
+- Make a MLX model based inference agent with basic tools and loop to convert raw to wiki
+- Ensure MLX model traversal on wiki created like this.
